@@ -1,2 +1,2 @@
 # curvmath
-https://mathhtmldev.github.io/curvlab/
+https://mathhtmldev.github.io/curvmath/
